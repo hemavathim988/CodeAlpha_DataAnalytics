@@ -1,0 +1,45 @@
+review_id,product,rating,review,score,keywords,sentiment,emotions
+1,Headphones,5,Absolutely love these headphones. The sound is amazing and the battery lasts all week.,0.6521739130434783,"love, amazing",Positive,joy
+2,Headphones,4,Great sound quality for the price and very comfortable to wear.,0.5698924731182795,"great, comfortable",Positive,"joy, trust"
+3,Headphones,1,Terrible build quality. The left ear stopped working after two weeks. Waste of money.,-0.6363636363636364,"terrible, stopped, waste",Negative,"anger, sadness"
+4,Headphones,2,Bass is weak and the microphone is awful. Not worth it.,-0.5555555555555556,"weak, awful",Negative,anger
+5,Headphones,3,"They are okay. Nothing special, but they work.",0.06976744186046512,okay,Neutral,
+6,Headphones,5,"Excellent noise cancelling, I use them every day and I'm very happy.",0.6190476190476191,"excellent, happy",Positive,joy
+7,Headphones,1,Worst purchase ever. Broke on day three and support was useless.,-0.6666666666666666,"worst, broke, useless",Negative,"anger, frustration"
+8,Headphones,4,Good battery life and a nice design. Pairing is easy.,0.5555555555555556,"good, nice, easy",Positive,trust
+9,Headphones,2,Disappointed. The sound is not clear and they hurt my ears.,-0.5294117647058824,"disappointed, hurt",Negative,sadness
+10,Headphones,3,Average product. Delivered on time and does the job.,0.0,,Neutral,
+11,Phone,5,Fantastic phone! The camera is brilliant and the screen is gorgeous.,0.68,"fantastic, brilliant, gorgeous",Positive,joy
+12,Phone,5,Super fast and smooth. Best phone I have ever owned.,0.678714859437751,"super, fast, smooth, best",Positive,joy
+13,Phone,4,Really good display and great performance. Battery could be better.,0.5604395604395604,"good, great",Positive,joy
+14,Phone,2,The phone is slow and keeps freezing. Very frustrating experience.,-0.6363636363636364,"slow, freezing, frustrating",Negative,frustration
+15,Phone,1,Awful. It overheats and the battery drains in a few hours. Do not buy.,-0.6363636363636364,"awful, overheats, drains",Negative,"anger, frustration"
+16,Phone,3,"Decent phone, fine for basic use. Camera is average.",0.2727272727272727,"decent, fine",Positive,
+17,Phone,4,Love the design and the fast charging. Highly recommended.,0.6396396396396397,"love, fast, recommended",Positive,"joy, trust"
+18,Phone,1,Horrible customer service and the screen cracked easily. Very disappointed.,-0.68,"horrible, cracked, disappointed",Negative,"anger, sadness"
+19,Phone,5,"Impressive speed, excellent camera and wonderful battery life.",0.68,"impressive, excellent, wonderful",Positive,joy
+20,Phone,2,Not good. The software is buggy and the speaker is poor.,-0.5833333333333334,"good, buggy, poor",Negative,frustration
+21,Book,5,"A beautiful, moving story. I could not put it down. Highly recommend.",0.6396396396396397,"beautiful, moving, recommend",Positive,trust
+22,Book,4,Well written and engaging with great characters.,0.5789473684210527,"well, engaging, great",Positive,joy
+23,Book,1,Boring and predictable. I hated the ending and regret buying it.,-0.6923076923076923,"boring, predictable, hated, regret",Negative,"anger, sadness"
+24,Book,2,The plot is confusing and the writing is poor.,-0.4666666666666667,"confusing, poor",Negative,frustration
+25,Book,3,It was fine. Some chapters were slow but overall acceptable.,-0.1111111111111111,"fine, slow, acceptable",Neutral,frustration
+26,Book,5,Brilliant and inspiring. One of the best books I have read this year.,0.68,"brilliant, inspiring, best",Positive,joy
+27,Book,1,Terrible. Badly edited and a complete waste of time.,-0.6521739130434783,"terrible, badly, waste",Negative,"anger, sadness"
+28,Book,4,Enjoyable read with a clever twist. Good value.,0.6363636363636364,"enjoyable, clever, good, value",Positive,joy
+29,Book,2,Dull characters and a weak story. Disappointing.,-0.6190476190476191,"dull, weak, disappointing",Negative,sadness
+30,Book,3,"Average read. Not bad, not great.",-0.09090909090909088,"bad, great",Neutral,joy
+31,Restaurant,5,Wonderful food and friendly staff. The best pasta I have ever tasted!,0.68,"wonderful, friendly, best, tasted",Positive,"joy, trust"
+32,Restaurant,4,Delicious meals and a lovely atmosphere. Will visit again.,0.5555555555555556,"delicious, lovely",Positive,joy
+33,Restaurant,1,Disgusting food and rude waiters. Never coming back.,-0.6,"disgusting, rude, never",Negative,anger
+34,Restaurant,2,Cold food and slow service. Very disappointing evening.,-0.6190476190476191,"cold, slow, disappointing",Negative,"sadness, frustration"
+35,Restaurant,3,Okay place. Food was decent but nothing memorable.,0.24528301886792456,"okay, decent",Positive,
+36,Restaurant,5,"Amazing flavours, fresh ingredients and excellent service. Love it.",0.7419354838709677,"amazing, flavours, fresh, excellent, love",Positive,joy
+37,Restaurant,1,Awful experience. The food was not fresh and the place was dirty.,-0.6261682242990655,"awful, fresh, dirty",Negative,anger
+38,Restaurant,4,Great value and a good menu. The staff were helpful and kind.,0.7037037037037037,"great, value, good, helpful, kind",Positive,"joy, trust"
+39,Restaurant,2,Overpriced and the portions were small. Not impressed.,-0.40298507462686567,"overpriced, small",Negative,
+40,Restaurant,3,"Average meal, average price. It was fine.",0.1111111111111111,fine,Neutral,
+41,Headphones,4,"Not bad at all, actually quite good for the price.",0.4736842105263158,"bad, good",Positive,
+42,Phone,2,The camera is not good and the battery is not great either.,-0.4736842105263158,"good, great",Negative,joy
+43,Book,4,I was not bored once. A really good story.,0.5121951219512195,"bored, good",Positive,sadness
+44,Restaurant,5,Never had a bad meal here. Absolutely wonderful.,0.5833333333333334,"never, bad, wonderful",Positive,joy

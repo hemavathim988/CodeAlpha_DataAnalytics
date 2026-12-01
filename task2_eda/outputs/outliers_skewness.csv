@@ -1,0 +1,31 @@
+feature,n_outliers,skewness
+area error,65,5.447
+radius error,38,3.089
+perimeter error,38,3.444
+worst area,35,1.859
+smoothness error,30,2.314
+fractal dimension error,28,3.924
+compactness error,28,1.902
+symmetry error,27,2.195
+mean area,25,1.646
+worst fractal dimension,24,1.663
+worst symmetry,23,1.434
+concavity error,22,5.11
+texture error,20,1.646
+concave points error,19,1.445
+mean concavity,18,1.401
+worst radius,17,1.103
+worst compactness,16,1.474
+mean compactness,16,1.19
+mean symmetry,15,0.726
+mean fractal dimension,15,1.304
+worst perimeter,15,1.128
+mean radius,14,0.942
+mean perimeter,13,0.991
+worst concavity,12,1.15
+mean concave points,10,1.171
+mean texture,7,0.65
+worst smoothness,7,0.415
+mean smoothness,6,0.456
+worst texture,5,0.498
+worst concave points,0,0.493

@@ -1,0 +1,72 @@
+EXPLORATORY DATA ANALYSIS - Breast Cancer Wisconsin (Diagnostic)
+
+QUESTIONS ASKED BEFORE ANALYSIS
+1. What is the structure of the data (rows, columns, types, missing values)?
+2. Is the diagnosis column balanced between malignant and benign cases?
+3. Which features differ most between malignant and benign tumours?
+4. Are features highly correlated with each other (redundancy)?
+5. Are there outliers or skewed distributions that need treatment before modelling?
+
+--- Q1: DATA STRUCTURE ---
+Shape: 569 rows x 31 columns
+Numeric features: 30 | Categorical: 1 (diagnosis)
+Missing values: 0
+Duplicate rows: 0
+
+Descriptive statistics (first 8 features):
+                     count    mean     std     min     25%     50%     75%      max
+mean radius          569.0   14.13    3.52    6.98   11.70   13.37   15.78    28.11
+mean texture         569.0   19.29    4.30    9.71   16.17   18.84   21.80    39.28
+mean perimeter       569.0   91.97   24.30   43.79   75.17   86.24  104.10   188.50
+mean area            569.0  654.89  351.91  143.50  420.30  551.10  782.70  2501.00
+mean smoothness      569.0    0.10    0.01    0.05    0.09    0.10    0.11     0.16
+mean compactness     569.0    0.10    0.05    0.02    0.06    0.09    0.13     0.35
+mean concavity       569.0    0.09    0.08    0.00    0.03    0.06    0.13     0.43
+mean concave points  569.0    0.05    0.04    0.00    0.02    0.03    0.07     0.20
+
+--- Q2: CLASS BALANCE ---
+Benign: 357 (62.7%)
+Malignant: 212 (37.3%)
+
+--- Q3: MALIGNANT vs BENIGN (Welch t-test + Cohen's d) ---
+H0: feature means are equal across groups. Significant at p<0.05: 26/30 features.
+Top 8 most discriminating features (largest |Cohen's d|):
+             feature  mean_malignant  mean_benign  cohens_d  p_value
+worst concave points           0.182        0.074     2.604      0.0
+     worst perimeter         141.370       87.006     2.372      0.0
+ mean concave points           0.088        0.026     2.325      0.0
+        worst radius          21.135       13.380     2.324      0.0
+      mean perimeter         115.365       78.075     2.123      0.0
+         mean radius          17.463       12.147     2.051      0.0
+          worst area        1422.286      558.899     1.970      0.0
+      mean concavity           0.161        0.046     1.871      0.0
+
+--- Q4: CORRELATION / REDUNDANCY ---
+Feature pairs with |r| > 0.90: 21
+      feature_1       feature_2     r
+    mean radius  mean perimeter 0.998
+   worst radius worst perimeter 0.994
+    mean radius       mean area 0.987
+ mean perimeter       mean area 0.987
+   worst radius      worst area 0.984
+worst perimeter      worst area 0.978
+   radius error perimeter error 0.973
+ mean perimeter worst perimeter 0.970
+Insight: radius, perimeter and area (mean/worst) are near-duplicates -> multicollinearity risk.
+
+--- Q5: OUTLIERS (IQR rule) & SKEWNESS ---
+Features with most outliers:
+                feature  n_outliers  skewness
+             area error          65     5.447
+           radius error          38     3.089
+        perimeter error          38     3.444
+             worst area          35     1.859
+       smoothness error          30     2.314
+fractal dimension error          28     3.924
+Highly skewed features (|skew| > 1): 22/30 -> consider log transform / scaling.
+
+--- KEY TAKEAWAYS ---
+* Clean dataset: no missing values or duplicates; mild imbalance (63% Benign).
+* 26 of 30 features differ significantly between groups; strongest: worst concave points, worst perimeter, mean concave points.
+* 21 highly correlated pairs -> use feature selection / regularisation before modelling.
+* 22 features are strongly right-skewed and many have outliers -> scale or transform.

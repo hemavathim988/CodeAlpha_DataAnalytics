@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+# optional: vaderSentiment (used automatically by Task 4 if installed)
