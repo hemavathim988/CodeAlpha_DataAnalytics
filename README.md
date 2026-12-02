@@ -28,4 +28,4 @@ Lexicon-based NLP (negation handling, intensifiers, emotion tags: joy/anger/sadn
 - Result: 22 positive / 5 neutral / 17 negative; 95.5% agreement with star-rating labels.
 - Note: the built-in lexicon was tuned while building on this small sample, so the agreement figure is optimistic. For a real evaluation, run it on a real review dataset (e.g. Amazon reviews, tweets, news headlines): `python sentiment_analysis.py reviews.csv` (needs a `review` column; `product` and `rating` optional).
 
-Author: Tarun V
+Author: Hemavathi M
